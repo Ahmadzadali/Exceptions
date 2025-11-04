@@ -14,7 +14,7 @@ public class Meeting
     }
     public override string ToString()
     {
-        return $"{FullName} {FromDate:dd-MM-yyyy},{ToDate:dd-MM-yyyy}";
+        return $"{FullName} {FromDate:dd-MM-yyyy-hh},{ToDate:dd-MM-yyyy-hh}";
     }
 
 }
